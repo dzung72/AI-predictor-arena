@@ -1,0 +1,8 @@
+- ❌ Other leagues
+- ❌ Other markets (over/under, correct score, BTTS)
+- ❌ User accounts, auth, rate limiting
+- ❌ **ANY model improvements** ← most likely killer
+- ❌ A pretty frontend
+- ❌ Microservices
+- ❌ A perfect data pipeline
+- ❌ Anything I "just want to try"
