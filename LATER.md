@@ -1,8 +1,12 @@
-- ❌ Other leagues
-- ❌ Other markets (over/under, correct score, BTTS)
-- ❌ User accounts, auth, rate limiting
-- ❌ **ANY model improvements** ← most likely killer
-- ❌ A pretty frontend
+## OUT OF SCOPE (v1)
+- ❌ League khác
+- ❌ Kèo khác 
+- ❌ Tài khoản người dùng, đăng nhập
+- ❌ **Cố làm AI đoán chính xác hơn** 
+- ❌ Prompt engineering vô tận để "vắt" thêm % đúng
+- ❌ Frontend đẹp
 - ❌ Microservices
-- ❌ A perfect data pipeline
-- ❌ Anything I "just want to try"
+- ❌ Data pipeline hoàn hảo
+- ❌ Bất cứ thứ gì "chỉ muốn thử cho biết"
+- ❌ Public building trên X/ Thread/ Facebook/ Instagram/ Reddit, Linkedln ...
+- ❌ Build pipeline để tự động share post trên social platform
