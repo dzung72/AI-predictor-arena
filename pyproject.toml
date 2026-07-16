@@ -1,0 +1,13 @@
+[project]
+name = "arena"
+version = "0.1.0"
+description = "Compare free LLMs on prediction tasks via OpenRouter"
+requires-python = ">=3.12"
+dependencies = ["httpx", "pydantic", "pydantic-settings"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
